@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hill Roast - Coffee Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#">Hill Roast</a>
+    <a href="#cart">Cart</a>
+  </header>
+
+  <section class="hero">
+    <h1>Coffee from the hills, roasted for your cup</h1>
+    <p>Pick a bag, add it to your cart and see your total.</p>
+  </section>
+
+  <main>
+    <h2>Our coffees</h2>
+    <div class="list">
+      <article>
+        <div class="bag" style="background:#e0a030"></div>
+        <div class="info"><h3>Morning Blend</h3><p>Smooth, with a chocolate taste</p></div>
+        <strong>₹349</strong>
+        <label><input type="checkbox" id="morning"><span></span></label>
+      </article>
+      <article>
+        <div class="bag" style="background:#7a3b2e"></div>
+        <div class="info"><h3>Dark Roast</h3><p>Strong and bold</p></div>
+        <strong>₹399</strong>
+        <label><input type="checkbox" id="dark"><span></span></label>
+      </article>
+      <article>
+        <div class="bag" style="background:#2f7d6d"></div>
+        <div class="info"><h3>Filter Coffee</h3><p>South Indian style with chicory</p></div>
+        <strong>₹299</strong>
+        <label><input type="checkbox" id="filter"><span></span></label>
+      </article>
+      <article>
+        <div class="bag" style="background:#4a78c2"></div>
+        <div class="info"><h3>Cold Brew Pack</h3><p>Steep overnight and serve chilled</p></div>
+        <strong>₹449</strong>
+        <label><input type="checkbox" id="cold"><span></span></label>
+      </article>
+    </div>
+
+    <section id="cart">
+      <h2>Your cart</h2>
+      <p>Items: <span class="count"></span></p>
+      <p class="total">Total: ₹<span class="sum"></span></p>
+    </section>
+  </main>
+
+  <footer>© 2026 Hill Roast. A practice project.</footer>
+</body>
+</html>

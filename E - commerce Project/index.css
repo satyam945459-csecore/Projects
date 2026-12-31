@@ -1,0 +1,30 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: Figtree, Arial, sans-serif; background: #f3f6fa; color: #1d2433; line-height: 1.5; }
+h1, h2, h3, .logo { font-family: "Young Serif", Georgia, serif; font-weight: 400; }
+a { color: inherit; text-decoration: none; }
+header { display: flex; justify-content: space-between; padding: 18px 6%; background: #23377a; color: #fff; font-size: 18px; }
+.hero { padding: 60px 6%; background: #23377a; color: #fff; border-top: 1px solid #4a5da0; }
+.hero h1 { font-size: clamp(34px, 6vw, 60px); line-height: 1.15; max-width: 16ch; margin-bottom: 14px; }
+main { max-width: 800px; margin: auto; padding: 40px 20px; }
+h2 { margin-bottom: 12px; }
+.list article { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 18px 0; border-bottom: 1px solid #cfd8e6; }
+.bag { width: 48px; height: 64px; border-radius: 4px 4px 10px 10px; border-top: 10px solid #1d2433; }
+.info { flex: 1 1 200px; }
+#cart { margin-top: 40px; padding: 24px; background: #fff; border-radius: 10px; }
+.total { font-size: 22px; font-weight: 700; margin-top: 12px; }
+footer { padding: 22px; text-align: center; }
+body { counter-reset: count total; }
+label { cursor: pointer; }
+label input { position: absolute; opacity: 0; }
+label span { display: inline-block; padding: 9px 16px; border-radius: 6px; background: #23377a; color: #fff; }
+label span::after { content: "Add to cart"; }
+input:checked + span { background: #b5432f; }
+input:checked + span::after { content: "Remove"; }
+input:focus-visible + span { outline: 3px solid #e0a030; }
+.count::after { content: counter(count); }
+.sum::after { content: counter(total); }
+#morning:checked { counter-increment: count 1 total 349; }
+#dark:checked { counter-increment: count 1 total 399; }
+#filter:checked { counter-increment: count 1 total 299; }
+#cold:checked { counter-increment: count 1 total 449; }
